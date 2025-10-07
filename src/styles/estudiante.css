@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+/* estilos mínimos para estudiante */
+
+.section-small { @apply text-sm text-slate-600; }

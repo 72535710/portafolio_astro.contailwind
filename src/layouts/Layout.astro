@@ -1,0 +1,9 @@
+---
+// Layout wrapper: prefer BaseLayout if present, otherwise render slot directly
+import BaseLayout from './BaseLayout.astro';
+---
+
+{/** If BaseLayout exists, use it. This keeps compatibility with pages that import Layout. */}
+<BaseLayout>
+  <slot />
+</BaseLayout>

@@ -1,0 +1,30 @@
+---
+// Personalized Hero / Welcome component
+// Cambia los valores de `name`, `title`, `description` y los URLs de `socials` abajo.
+const name = 'Leonardo Percy Rafael Ricse'
+// keep the title that was already present
+const title = 'Desarrollador/a Web'
+// Breve descripción: cambiala si prefieres otro texto
+const description = 'Futuro científico de datos enfocado en meteorología.'
+const socials = [
+  { name: 'GitHub', url: 'https://github.com/72535710' }
+]
+const avatar = '/img/perfil.jpg' // utiliza `public/img/perfil.jpg` si existe
+---
+
+<section class="welcome p-6 md:p-12 flex flex-col md:flex-row items-center gap-8">
+  <img src={avatar} alt={`${name} avatar`} class="w-40 h-40 rounded-full object-cover shadow-md" />
+
+  <div class="flex-1">
+    <h1 class="text-4xl font-extrabold">{name}</h1>
+    <p class="text-xl text-indigo-600 mt-1">{title}</p>
+    <p class="mt-4 text-gray-700 max-w-prose">{description}</p>
+
+    <div class="mt-6 flex items-center gap-4">
+      {socials.map(s => (
+        <a class="text-sm text-indigo-600 hover:underline" href={s.url} target="_blank" rel="noopener noreferrer">{s.name}</a>
+      ))}
+      <a class="ml-4 inline-block bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700" href="/cv.pdf" target="_blank">Descargar CV</a>
+    </div>
+  </div>
+</section>

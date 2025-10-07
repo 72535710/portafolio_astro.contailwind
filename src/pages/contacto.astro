@@ -1,0 +1,38 @@
+---
+import Layout from '../layouts/Layout.astro';
+import '../styles/contacto.css';
+
+// Cambia este número por tu número real en formato internacional (ej: +5491123456789)
+const whatsappNumber = '+5491123456789';
+const whatsappLink = `https://wa.me/${whatsappNumber.replace(/\D/g, '')}`;
+
+---
+
+<Layout>
+	<main class="container container-narrow py-12">
+		<h1 class="text-3xl font-bold mb-4">Contacto</h1>
+
+		<p class="mb-6 text-slate-700">Puedes escribirme por correo o enviarme un mensaje por WhatsApp.</p>
+
+		<div class="flex items-center gap-4">
+			<a class="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-green-600 text-white hover:bg-green-700 soft-transition" href={whatsappLink} target="_blank" rel="noopener noreferrer">
+				<!-- WhatsApp icon (SVG) -->
+				<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+					<path d="M20.5 3.5v17l-3-3H7A4 4 0 0 1 3 13.5V7A4 4 0 0 1 7 3h13.5z"></path>
+					<path d="M8.5 10.5c1-1 2.5-1.5 3.5-1.5s2.5.5 3.5 1.5 1.5 2 1 3-1 2-2 2-2-.5-3-1-2-1-3-1.5"/>
+				</svg>
+				<span>WhatsApp</span>
+			</a>
+
+			<a class="inline-block px-4 py-2 rounded-md border border-slate-300 hover:bg-slate-100 soft-transition" href="mailto:tu@correo.com">Email</a>
+		</div>
+
+		<!-- Floating WhatsApp button -->
+		<a href={whatsappLink} target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-50 bg-green-600 hover:bg-green-700 text-white p-4 rounded-full shadow-lg" aria-label="WhatsApp">
+			<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+				<path d="M20.5 3.5v17l-3-3H7A4 4 0 0 1 3 13.5V7A4 4 0 0 1 7 3h13.5z"></path>
+				<path d="M8.5 10.5c1-1 2.5-1.5 3.5-1.5s2.5.5 3.5 1.5 1.5 2 1 3-1 2-2 2-2-.5-3-1-2-1-3-1.5"/>
+			</svg>
+		</a>
+	</main>
+</Layout>

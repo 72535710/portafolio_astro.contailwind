@@ -1,0 +1,7 @@
+/* Base CSS: importe central para estilos globales del sitio.
+   Este archivo se importa desde el layout principal y debe contener
+   las reglas globales (variables de identidad, utilidades y componentes).
+   Mantengo la versión principal en `global.css` para compatibilidad, y
+   este archivo simplemente lo incluye para cumplir el criterio de "base.css".
+*/
+@import "./global.css";

@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import '../styles/cv.css';
+const title = 'CV · Leonardo Percy';
+const description = 'Descarga mi CV y datos de contacto.';
+---
+
+<BaseLayout {title} {description}>
+  <main class="container container-narrow py-12">
+    <h1 class="text-2xl font-bold mb-4">Currículum</h1>
+    <p class="text-slate-600 mb-6">Descarga mi CV en PDF o visualízalo en la web.</p>
+
+    <div class="flex gap-3">
+      <a class="px-4 py-2 rounded-md bg-amber-500 text-black font-semibold" href="/cv.pdf" download>Descargar CV (PDF)</a>
+      <a class="px-4 py-2 rounded-md border border-slate-300" href="/sobremi">Ver perfil</a>
+    </div>
+  </main>
+</BaseLayout>

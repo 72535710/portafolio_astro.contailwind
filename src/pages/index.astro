@@ -1,0 +1,100 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import "../styles/index.css"; // bg-hero, typing, splash
+const title = "Inicio · Leonardo Percy";
+const description = "Portafolio proprofesionla de Leonardo Percy.";
+---
+
+<BaseLayout {title} {description}>
+
+  <!-- Splash (solo en esta página) -->
+  <div
+    id="intro-splash"
+    class="fixed inset-0 z-[999] grid place-items-center bg-slate-950 text-white transition-opacity duration-200 opacity-100"
+  >
+    <div class="text-center">
+      <h1 class="text-3xl md:text-4xl font-bold drop-shadow">Leonardo Percy</h1>
+  <p class="opacity-80">Meteorólogo | Futuro científico de datos</p>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <header class="bg-hero border-b border-white/10 py-12 text-center">
+    <div class="container container-narrow">
+      <img
+        src="/img/perfil.jpg"
+        alt="Foto de Leonardo Percy"
+        width="160" height="160"
+        class="avatar avatar-float mx-auto mb-4"
+      />
+
+      <!-- GIF opcional: coloca tu GIF en public/img/anim.gif para que se use localmente -->
+      <div id="hero-gif" class="mx-auto mt-4">
+        <img id="hero-gif-img" src="/img/anim.gif" alt="Animación" class="w-48 h-auto rounded-lg shadow-md" />
+      </div>
+
+      <!-- Ajusta --chars al número de caracteres del texto -->
+      <h2 class="typing text-2xl md:text-3xl font-bold text-white" style="--chars: 26">
+        ¡Hola! Soy Leonardo Percy
+      </h2>
+
+      <p class="mt-2 text-slate-200/90">
+        Experiencia en el sector panadero (18 años), lideré la distribucion de pan y 
+        tambien trabaje como ayudante de carpinteria.
+      </p>
+
+      <div class="mt-4 flex justify-center gap-3">
+        <a
+          href="/proyectos"
+          class="px-5 py-3 rounded-lg bg-blue-600 text-white font-semibold hover:bg-blue-700"
+        >Ver proyectos</a>
+        <a
+          href="/contacto"
+          class="px-5 py-3 rounded-lg border border-white/70 text-white/90 hover:bg-white hover:text-slate-900"
+        >Contáctame</a>
+      </div>
+
+      <div class="mt-6 flex flex-wrap justify-center gap-3">
+        <span class="badge-metric"><strong>18+</strong>&nbsp;años sector financiero</span>
+        <span class="badge-metric"><strong>BI/Analytics</strong>&nbsp;dashboards</span>
+        <span class="badge-metric"><strong>Full-stack</strong>&nbsp;web & móvil</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- TARJETAS -->
+  <main class="container container-narrow py-10">
+    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <a href="/sobremi" class="block">
+        <div class="card-highlight">
+          <div class="card-inner card-soft card-hover h-full">
+            <h5 class="font-bold mb-1">Sobre mí</h5>
+            <p class="text-sm text-slate-600">Conóceme un poco más.</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="/habilidades" class="block">
+        <div class="card-highlight">
+          <div class="card-inner card-soft card-hover h-full">
+            <h5 class="font-bold mb-1">Habilidades</h5>
+            <p class="text-sm text-slate-600">Stack técnico y herramientas.</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="/proyectos" class="block">
+        <div class="card-highlight">
+          <div class="card-inner card-soft card-hover h-full">
+            <h5 class="font-bold mb-1">Proyectos</h5>
+            <p class="text-sm text-slate-600">Explora mis proyectos recientes.</p>
+          </div>
+        </div>
+      </a>
+    </div>
+  </main>
+
+
+  
+
+</BaseLayout>

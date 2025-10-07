@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+/* estilos mínimos para la página profesional */
+
+.header-small { @apply text-lg text-slate-700; }

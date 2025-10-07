@@ -1,0 +1,30 @@
+---
+import Layout from '../../layouts/Layout.astro';
+const title = 'Alarma · Proyecto B';
+const description = 'Script de alarma simple en Python.';
+---
+
+<Layout {title} {description}>
+  <main class="container container-narrow py-12">
+    <h1 class="text-2xl font-bold mb-4">Alarma (Python)</h1>
+    <p class="text-slate-600 mb-6">Script descargable en Python que permite programar una alarma por hora y reproducir un sonido (o mostrar un texto) cuando se cumple.</p>
+
+    <div class="bg-white/5 p-4 rounded-lg shadow-sm">
+      <h4 class="font-semibold">Descargar y ejecutar</h4>
+      <ol class="list-decimal ml-6 mt-2 text-sm text-slate-300 space-y-2">
+        <li>Descarga el script: <a class="text-indigo-400 underline" href="/scripts/alarm.py" download>alarm.py</a></li>
+        <li>Instala Python 3 si no lo tienes (https://www.python.org/downloads/)</li>
+        <li>Desde la terminal ejecuta: <code>python alarm.py</code> y sigue las instrucciones interactivas.</li>
+      </ol>
+
+      <div class="mt-4 text-sm text-slate-400">
+        Nota: en Windows puede pedir permisos para reproducir sonido o usar notificaciones. El script intenta usar la biblioteca estándar; si quieres reproducir un sonido real puedes usar un paquete como <code>playsound</code> o ejecutar un comando del sistema.
+      </div>
+
+      <pre class="mt-4 bg-slate-900 p-3 rounded text-sm text-slate-200"><code># Ejemplo de uso dentro del script:
+# Ingresa la hora en formato HH:MM (24h)
+# Luego el script esperará y "alarma" cuando llegue la hora.
+ </code></pre>
+    </div>
+  </main>
+</Layout>

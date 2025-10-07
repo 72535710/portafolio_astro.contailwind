@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+/* estilos mínimos para la página CV */
+
+.cv-meta { @apply text-sm text-slate-600; }
